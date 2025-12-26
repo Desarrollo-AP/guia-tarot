@@ -1,0 +1,16 @@
+.home-content-cards {
+  display: grid;
+  gap: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.home {
+  text-align: center;
+}
+
+@media (min-width: 800px) {
+  .home-content-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

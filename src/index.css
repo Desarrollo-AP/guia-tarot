@@ -1,0 +1,13 @@
+body {
+  margin: 1rem;
+  background-color: rgb(23, 22, 22);
+  color: var(--primary); 
+  font-family: Lora;
+}
+
+:root{
+  --primary: rgb(225 172 14);
+}
+img{
+  border-radius: 1rem;
+}

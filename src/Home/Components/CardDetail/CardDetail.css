@@ -1,0 +1,30 @@
+.card-det {
+  background-color: rgba(130, 130, 130, 0.414);
+  padding: 1rem;
+  border-bottom-right-radius: 9rem;
+  border-top-left-radius: 5rem;
+  text-align: center;
+  transition: all 0.7s;
+}
+.card-det:hover {
+  box-shadow: 0px 0px 20px;
+}
+
+.card-det-title {
+  font-size: 1.5rem;
+  font-style: italic;
+}
+
+.card-det-text {
+  text-align: left;
+  padding-right: 2.5rem;
+}
+.card-det-img {
+  max-width: 250px;
+}
+
+@media (min-width: 800px) {
+  .card-det {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

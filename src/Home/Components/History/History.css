@@ -1,0 +1,99 @@
+/* Combination.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@1,400&display=swap');
+
+
+
+.header-historia {
+  text-align: center;
+  font-size: 2em;
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  color: #ffd700;
+  box-shadow: 0 4px 8px rgba(255, 215, 0, 0.5);
+  transition: background-color 0.3s ease;
+  border-radius: 5px;
+}
+
+.main-historia {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 90%;
+  max-width: 800px;
+  padding: 2rem;
+  margin: 0 auto;
+  background-color: rgba(0, 0, 0, 0.6);
+  border-radius: 8px;
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+}
+
+.contenido-general-historia {
+  width: 100%;
+  text-align: justify;
+}
+
+.historia-contenido {
+  font-size: 1.2em;
+  line-height: 1.8;
+  margin: 1.5rem 0;
+  padding: 1rem;
+  background-color: rgba(255, 215, 0, 0.05);
+  border-left: 4px solid rgba(255, 215, 0, 0.8);
+  border-radius: 4px;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.historia-contenido:hover {
+  background-color: rgba(255, 215, 0, 0.1);
+  transform: translateX(10px);
+}
+
+.img-historia {
+  width: 100%;
+  max-width: 400px;
+  margin: 2rem auto;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.7);
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.img-historia:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(255, 215, 0, 1);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .header-historia {
+    font-size: 1.8em;
+    padding: 1rem;
+  }
+
+  .main-historia {
+    padding: 1.5rem;
+  }
+
+  .historia-contenido {
+    font-size: 1.1em;
+  }
+
+  .img-historia {
+    width: 90%;
+  }
+}
+
+@media (max-width: 480px) {
+  .header-historia {
+    font-size: 1.5em;
+  }
+
+  .historia-contenido {
+    font-size: 1em;
+  }
+
+  .img-historia {
+    width: 100%;
+  }
+}
